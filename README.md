@@ -11,6 +11,6 @@ You can read this Jupyter Notebook (`mmpbsa.ipynb`) in the main directory, which
 
 ---
 
-# Reference
+## Reference
 
 Valdés-Tresanco, Mario S., et al. gmx_MMPBSA: a new tool to perform end-state free energy calculations with GROMACS. Journal of chemical theory and computation 2021, 17, 6281-6291.
